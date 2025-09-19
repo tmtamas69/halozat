@@ -1,0 +1,40 @@
+switch
+
+------------------
+🔌 Alapvető funkciók
+
+Adattovábbítás: A switch képes fogadni adatcsomagokat egy eszköztől, és azokat célzottan továbbítani a megfelelő eszköz felé.
+
+MAC-cím alapján működik: A switch MAC-cím táblát vezet, és ez alapján dönti el, hova küldje az adatokat (ellentétben a hubbal, ami mindenkinek elküldi).
+
+📊 Teljesítmény és típusok
+
+Portszám: Lehet 5, 8, 16, 24, 48 portos, vagy még több.
+
+Sebesség:
+
+10/100 Mbps (Fast Ethernet)
+
+10/100/1000 Mbps (Gigabit Ethernet)
+
+10 Gbps vagy több (nagyvállalati switch-eknél)
+
+Layer 2 vagy Layer 3:
+
+Layer 2 switch: csak MAC-címekkel dolgozik (adatkapcsolati réteg)
+
+Layer 3 switch: IP-címekkel is dolgozik, routing funkciókat is ellát (hasonlít egy routerre)
+
+------------------
+
+
+HUB
+
+
+🧩 Alapfunkció
+
+A hub egy egyszerű jeltovábbító eszköz: ha kap egy adatcsomagot az egyik portján, minden más portra továbbítja azt.
+
+Nem nézi meg, ki a címzett – mindenki megkapja az adatot, de csak a címzett fogja feldolgozni.
+
+Ez olyan, mintha egy hangszórón keresztül mondanál valamit, és mindenki hallaná, de csak egy embernek szánnád.
